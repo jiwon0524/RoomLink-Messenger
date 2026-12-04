@@ -53,3 +53,15 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# RoomLink build outputs
+/roomlink-server
+/roomlink-client
+
+/test-transfer
+
+/test-profile
+
+# Python test caches
+__pycache__/
+*.py[cod]
